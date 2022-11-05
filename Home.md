@@ -4,3 +4,5 @@ http://furlings.gazerbeam.com
 https://www.youtube.com/channel/UCgNvF8TU3_4dEj9oZxcEqAg
 # Crazy Plushies Page (Sister Site)
 http://crazyplushies.gazerbeam.com
+# Discussion Group
+https://groups.google.com/g/thefurlings
