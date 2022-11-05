@@ -6,3 +6,5 @@ https://www.youtube.com/channel/UCgNvF8TU3_4dEj9oZxcEqAg
 http://crazyplushies.gazerbeam.com
 # Discussion Group
 https://groups.google.com/g/thefurlings
+# Facebook
+https://www.facebook.com/The-Furlings-105207812404850
